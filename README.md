@@ -1,12 +1,10 @@
 # Huskara — PT Huskara Agro Global
 
-\<p align="center">   \<strong>Turning Agricultural Resources into Global Opportunities.\</strong> \</p>
+**Turning Agricultural Resources into Global Opportunities.**
 
-\<p align="center">   Official corporate website of PT Huskara Agro Global. \</p>
+Official corporate website of PT Huskara Agro Global.
 
-\<p align="center">
-&#x20; \<a href="[https://huskara.vercel.app/](https://huskara.vercel.app/)">Visit Website\</a>
-\</p>
+[Visit Website](https://huskara.vercel.app/)
 
 ---
 
@@ -42,14 +40,9 @@ To unlock the potential of Indonesia's agricultural resources and deliver sustai
 
 ---
 
-\<p align="center">
-&#x20; \<strong>HUSKARA\</strong>\<br/>
-&#x20; \<sub>PT Huskara Agro Global\</sub>\<br/>\<br/>
-&#x20; \<em>From Local Agricultural Resources to Global Sustainable Solutions.\</em>
-\</p>
+**HUSKARA**  
+PT Huskara Agro Global
 
-\<p align="center">
-&#x20; \<a href="[https://huskara.vercel.app/](https://huskara.vercel.app/)">Website\</a> ·
-&#x20; \<a href="[https://github.com/Veloxium/huskara](https://github.com/Veloxium/huskara)">GitHub\</a>
-\</p>
+*From Local Agricultural Resources to Global Sustainable Solutions.*
 
+[Website](https://huskara.vercel.app/) · [GitHub](https://github.com/Veloxium/huskara)
