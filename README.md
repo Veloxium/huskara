@@ -2,30 +2,30 @@
 
 **Turning Agricultural Resources into Global Opportunities.**
 
-Official corporate website of PT Huskara Agro Global.
+Website resmi PT Huskara Agro Global.
 
-[Visit Website](https://huskara.vercel.app/)
+[Website](https://huskara.vercel.app/)
 
 ---
 
-## About Huskara
+## Tentang Huskara
 
-**Huskara** is the digital presence of **PT Huskara Agro Global**, an Indonesian company specializing in processed rice husk and agricultural biomass.
+**Huskara** merupakan representasi digital dari **PT Huskara Agro Global**, perusahaan Indonesia yang bergerak di bidang pengolahan dan pemasokan sekam padi (*processed rice husk*) serta biomassa pertanian (*agricultural biomass*).
 
-Based in Sumbawa, Indonesia, Huskara focuses on connecting local agricultural resources with global industrial demand through reliable sourcing, material quality, and sustainable supply solutions.
+Berbasis di Sumbawa, Indonesia, Huskara berfokus menghubungkan potensi sumber daya pertanian lokal dengan kebutuhan industri global melalui proses pengadaan yang andal, pengendalian kualitas material, dan solusi pasokan berkelanjutan.
 
-We believe agricultural by-products hold valuable potential to support a more sustainable future.
+Kami percaya bahwa hasil samping pertanian memiliki potensi besar untuk mendukung masa depan yang lebih berkelanjutan.
 
-## What We Do
+## Bidang Usaha
 
-- **Agricultural Biomass Supply** — Supplying processed rice husk and agricultural biomass for industrial applications.
-- **Sustainable Sourcing** — Connecting agricultural resources with responsible sourcing practices.
-- **Quality & Material Control** — Maintaining product consistency and quality throughout the supply process.
-- **Global Partnership** — Building reliable business relationships with international customers and partners.
+- **Agricultural Biomass Supply** — Menyediakan sekam padi olahan dan biomassa pertanian untuk berbagai kebutuhan industri.
+- **Sustainable Sourcing** — Menghubungkan sumber daya pertanian dengan praktik pengadaan yang bertanggung jawab.
+- **Quality & Material Control** — Menjaga konsistensi dan kualitas produk selama proses pasokan.
+- **Global Partnership** — Membangun hubungan bisnis yang andal dengan pelanggan dan mitra internasional.
 
-## Website Highlights
+## Fitur Website
 
-The Huskara website introduces the company's identity, capabilities, and business offerings through:
+Website Huskara memperkenalkan identitas perusahaan, kapabilitas bisnis, serta produk yang ditawarkan melalui beberapa bagian utama:
 
 - Company Overview
 - Business Excellence
@@ -34,9 +34,9 @@ The Huskara website introduces the company's identity, capabilities, and busines
 - Leadership Profile
 - Contact & Business Inquiries
 
-## Our Vision
+## Visi Kami
 
-To unlock the potential of Indonesia's agricultural resources and deliver sustainable biomass solutions to industries worldwide.
+Mengoptimalkan potensi sumber daya pertanian Indonesia dan menghadirkan solusi biomassa berkelanjutan bagi industri di seluruh dunia.
 
 ---
 
