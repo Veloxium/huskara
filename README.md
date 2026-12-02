@@ -1,78 +1,55 @@
-# React + TypeScript + Vite
+# Huskara — PT Huskara Agro Global
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+\<p align="center">   \<strong>Turning Agricultural Resources into Global Opportunities.\</strong> \</p>
 
-Currently, two official plugins are available:
+\<p align="center">   Official corporate website of PT Huskara Agro Global. \</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+\<p align="center">
+&#x20; \<a href="[https://huskara.vercel.app/](https://huskara.vercel.app/)">Visit Website\</a>
+\</p>
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## About Huskara
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+**Huskara** is the digital presence of **PT Huskara Agro Global**, an Indonesian company specializing in processed rice husk and agricultural biomass.
 
-## Expanding the ESLint configuration
+Based in Sumbawa, Indonesia, Huskara focuses on connecting local agricultural resources with global industrial demand through reliable sourcing, material quality, and sustainable supply solutions.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+We believe agricultural by-products hold valuable potential to support a more sustainable future.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## What We Do
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- **Agricultural Biomass Supply** — Supplying processed rice husk and agricultural biomass for industrial applications.
+- **Sustainable Sourcing** — Connecting agricultural resources with responsible sourcing practices.
+- **Quality & Material Control** — Maintaining product consistency and quality throughout the supply process.
+- **Global Partnership** — Building reliable business relationships with international customers and partners.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Website Highlights
 
-```
+The Huskara website introduces the company's identity, capabilities, and business offerings through:
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+- Company Overview
+- Business Excellence
+- Agricultural Sourcing & Operations Gallery
+- Product Information
+- Leadership Profile
+- Contact & Business Inquiries
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Our Vision
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+To unlock the potential of Indonesia's agricultural resources and deliver sustainable biomass solutions to industries worldwide.
 
-```
+---
+
+\<p align="center">
+&#x20; \<strong>HUSKARA\</strong>\<br/>
+&#x20; \<sub>PT Huskara Agro Global\</sub>\<br/>\<br/>
+&#x20; \<em>From Local Agricultural Resources to Global Sustainable Solutions.\</em>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://huskara.vercel.app/](https://huskara.vercel.app/)">Website\</a> ·
+&#x20; \<a href="[https://github.com/Veloxium/huskara](https://github.com/Veloxium/huskara)">GitHub\</a>
+\</p>
+
